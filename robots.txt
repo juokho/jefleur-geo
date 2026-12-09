@@ -9,3 +9,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://jefleur-geo.juok-ho.workers.dev/sitemap.xml
